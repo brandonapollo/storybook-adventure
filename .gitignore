@@ -1,0 +1,20 @@
+# Environment — contains API keys, never commit
+.env
+
+# Database — contains user data
+*.db
+*.db-shm
+*.db-wal
+
+# Uploaded face photos — personal images
+uploads/faces/*
+!uploads/faces/.gitkeep
+
+# Dependencies
+node_modules/
+
+# Build output
+client/dist/
+
+# OS
+.DS_Store

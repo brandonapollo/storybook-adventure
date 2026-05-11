@@ -1,0 +1,124 @@
+.layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: var(--bg);
+}
+
+.campaignBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 24px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.campaignTitle {
+  font-family: 'Cinzel', serif;
+  color: var(--accent);
+  font-size: 0.9rem;
+  letter-spacing: 0.05em;
+}
+
+.campaignProgress {
+  color: var(--text-dim);
+  font-size: 0.8rem;
+  font-style: italic;
+}
+
+.main {
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  gap: 0;
+  flex: 1;
+  min-height: 0;
+}
+
+.narrative {
+  padding: 28px 32px;
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  overflow-y: auto;
+}
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  gap: 0;
+}
+
+.characterPanel {
+  border-bottom: 1px solid var(--border);
+}
+
+.characterPanel.dead {
+  opacity: 0.4;
+  filter: grayscale(1);
+}
+
+.deathScreen {
+  background: rgba(192, 57, 43, 0.1);
+  border: 1px solid var(--danger);
+  border-radius: 8px;
+  padding: 24px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.deathScreen h2 {
+  font-family: 'Cinzel', serif;
+  color: var(--danger);
+  font-size: 1.4rem;
+}
+
+.deathScreen p { color: var(--text-dim); }
+
+.deathBtn {
+  background: var(--danger);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-family: 'Cinzel', serif;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.victoryScreen {
+  background: rgba(39, 174, 96, 0.1);
+  border: 1px solid var(--success);
+  border-radius: 8px;
+  padding: 24px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.victoryScreen h2 {
+  font-family: 'Cinzel', serif;
+  color: var(--success);
+  font-size: 1.4rem;
+}
+
+.victoryBtn {
+  background: var(--success);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-family: 'Cinzel', serif;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+@media (max-width: 768px) {
+  .main { grid-template-columns: 1fr; }
+  .narrative { border-right: none; border-bottom: 1px solid var(--border); }
+}
